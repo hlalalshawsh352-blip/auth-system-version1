@@ -1,0 +1,135 @@
+# =========================
+# OS FILES
+# =========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# =========================
+# GIT INTERNAL CACHE
+# =========================
+
+# Git local cache / temp
+.git/logs/
+.git/index.lock
+.git/refs/
+.git/hooks/
+
+# =========================
+# PYTHON
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.env/
+ENV/
+env/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.coverage
+.cache/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# DATABASES
+# =========================
+
+*.sqlite3
+*.db
+
+# =========================
+# LOG FILES
+# =========================
+
+*.log
+logs/
+
+# =========================
+# IDEs / EDITORS
+# =========================
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# NODE.JS
+# =========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# DOCKER
+# =========================
+
+docker-compose.override.yml
+
+# =========================
+# TEMP FILES
+# =========================
+
+tmp/
+temp/
+*.tmp
+*.bak
+
+# =========================
+# SECURITY
+# =========================
+
+*.pem
+*.key
+*.crt
+secrets/
